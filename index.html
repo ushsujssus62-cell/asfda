@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5.0.0/dist/full.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-base-300 min-h-screen flex items-center justify-center p-4">
+
+    <div class="card w-80 bg-base-100 shadow-2xl border border-primary/20 p-4">
+        <div class="card-body p-0">
+            <div class="bg-base-200 rounded-xl p-4 mb-4 text-right overflow-hidden border border-base-300">
+                <div id="prev-op" class="text-sm opacity-50 h-5"></div>
+                <div id="display" class="text-3xl font-bold truncate">0</div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2">
+                <button class="btn btn-error col-span-2" onclick="clearDisplay()">AC</button>
+                <button class="btn btn-outline" onclick="appendOperator('/')">/</button>
+                <button class="btn btn-outline" onclick="appendOperator('*')">×</button>
+                
+                <button class="btn btn-ghost" onclick="appendNumber('7')">7</button>
+                <button class="btn btn-ghost" onclick="appendNumber('8')">8</button>
+                <button class="btn btn-ghost" onclick="appendNumber('9')">9</button>
+                <button class="btn btn-primary" onclick="appendOperator('-')">-</button>
+                
+                <button class="btn btn-ghost" onclick="appendNumber('4')">4</button>
+                <button class="btn btn-ghost" onclick="appendNumber('5')">5</button>
+                <button class="btn btn-ghost" onclick="appendNumber('6')">6</button>
+                <button class="btn btn-primary" onclick="appendOperator('+')">+</button>
+                
+                <button class="btn btn-ghost" onclick="appendNumber('1')">1</button>
+                <button class="btn btn-ghost" onclick="appendNumber('2')">2</button>
+                <button class="btn btn-ghost" onclick="appendNumber('3')">3</button>
+                <button class="btn btn-success row-span-2 h-full" onclick="calculate()">=</button>
+                
+                <button class="btn btn-ghost col-span-2" onclick="appendNumber('0')">0</button>
+                <button class="btn btn-ghost" onclick="appendNumber('.')">.</button>
+            </div>
+        </div>
+    </div>
+     <script src="./calculator.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
+
+
